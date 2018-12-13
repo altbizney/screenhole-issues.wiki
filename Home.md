@@ -24,6 +24,19 @@ x.password_confirmation = "football"
 x.save
 ```
 
+## Change username
+
+- Run `rails console`
+- Find the user and store them in a variable
+- Set their `username` to a new username
+- Save the user. You should see some `UPDATE` SQL commands and no errors
+
+```
+x = User.find_by_username('jacob')
+x.username = "jcb"
+x.save
+```
+
 ## Delete a user
 
 - Run `rails console`

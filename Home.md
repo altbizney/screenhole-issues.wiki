@@ -47,5 +47,5 @@ Note: be careful with this, as its technically possible to destroy every user. B
 
 ```
 User.find_by_username('dick')
-User.destroy(4)
+User.destroy(4) # 4 being whatever the ID returned by the previous command was
 ```

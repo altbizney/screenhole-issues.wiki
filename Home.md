@@ -1,7 +1,7 @@
 Welcome to the screenhole wiki!
 
 
-## Running Rails console
+## Running `rails console`
 
 Log into Heroku and open the `screenhole-api` app, then click on More -> Run console. Type `rails console` into the box and hit "Run". You're now in the rails console.
 

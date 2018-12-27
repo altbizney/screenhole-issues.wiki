@@ -62,3 +62,5 @@ Buttcoin.create(user_id: x.id, amount: 1000, note: "because you're cute")
 ```
 
 Note: its a ledger, so positive numbers are grants and negative numbers are spends. So if for some reason you want to deduct buttcoin from someone, just make `amount` a negative number.
+
+Also, the `note` field isn't shown anywhere currently.

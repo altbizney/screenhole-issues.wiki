@@ -49,3 +49,16 @@ Note: be careful with this, as its technically possible to destroy every user. B
 User.find_by_username('dick')
 User.destroy(4) # 4 being whatever the ID returned by the previous command was
 ```
+
+## Giving buttcoin
+
+- Run `rails console`
+- Find the user and observe their user ID
+- Create an entry for the amount to grant to the buttcoin ledger, associated with their user ID. You should see a successful INSERT command.
+
+```
+x = User.find_by_username('jacob')
+Buttcoin.create(user_id: x.id, amount: 1000, note: "because you're cute")
+```
+
+Note: its a ledger, so positive numbers are grants and negative numbers are spends. So if for some reason you want to deduct buttcoin from someone, just make `amount` a negative number.

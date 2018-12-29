@@ -50,7 +50,8 @@ User.find_by_username('dick')
 User.destroy(4) # 4 being whatever the ID returned by the previous command was
 
 # if you get some errors, run these before trying User.destroy()
-# using `4` as the example ID here as well
+# using `4` as the example ID below as well
+
 Note.where(:user_id => 4).destroy_all
 Note.where(:actor_id => 4).destroy_all
 Chomment.where(:user_id => 4).destroy_all

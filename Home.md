@@ -48,6 +48,14 @@ Note: be careful with this, as its technically possible to destroy every user. B
 ```
 User.find_by_username('dick')
 User.destroy(4) # 4 being whatever the ID returned by the previous command was
+
+# if you get some errors, run these before trying User.destroy()
+# using `4` as the example ID here as well
+Note.where(:user_id => 4).destroy_all
+Note.where(:actor_id => 4).destroy_all
+Chomment.where(:user_id => 4).destroy_all
+Note.where(:user_id => 4).destroy_all
+Buttcoin.where(:actor_id => 4).destroy_all
 ```
 
 ## Giving buttcoin

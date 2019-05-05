@@ -37,6 +37,14 @@ x.username = "jcb"
 x.save
 ```
 
+## Wipe user's data without deleting their account
+```
+x = User.find_by_username('mrhole')
+Grab.where(:user_id => x.id).destroy_all
+Chomment.where(:user_id => x.id).destroy_all
+Note.where(:user_id => x.id).destroy_all
+```
+
 ## Delete a user
 
 - Run `rails console`
